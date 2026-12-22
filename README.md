@@ -2,23 +2,18 @@
 
 sdrnoanti
 
-本仓库仅分发已编译产物，不包含源代码。
+Dalamud 插件仓库清单：`https://raw.githubusercontent.com/MISAEKU/sdrnoanti/main/pluginmaster.json`
 
-## 手动安装（必须）
+## 安装
 
-Daily Routines 2.3.2.0 会校验插件安装来源，通过下方自定义仓库 **直接安装会报**
-`当前插件来源自非指定第三方仓库，禁止加载`，所以请按下面步骤手动安装：
+1. 在 Dalamud 插件设置 → 自定义插件仓库 中点击「添加」，填入：
+   `https://raw.githubusercontent.com/MISAEKU/sdrnoanti/main/pluginmaster.json`
+2. 在插件列表中找到 `sdrnoanti` 并安装。
+3. 如果已安装官方 Daily Routines（2.3.3.x），请先**禁用或卸载官方版**再启用 sdrnoanti——两者都提供日常功能且会注册相同的命令与热键，可能导致冲突。
+4. 重新加载或重启游戏，勾选启用 `sdrnoanti` 即可。
 
-1. 退出游戏。
-2. 打开 `%APPDATA%\XIVLauncherCN\installedPlugins\DailyRoutines\`。
-3. 如果里面有 `2.3.3.1` 文件夹，把它重命名或移到别处备份（不要和 `2.3.2.0` 放在一起）。
-4. 从 [Releases](https://github.com/MISAEKU/sdrnoanti/releases/tag/v2.3.2.0) 下载 `latest.zip`，
-   解压到新建的 `%APPDATA%\XIVLauncherCN\installedPlugins\DailyRoutines\2.3.2.0\` 文件夹内
-   （解压后 `DailyRoutines.json` 和 `DailyRoutines.dll` 要直接在这个文件夹里）。
-5. 启动游戏，Dalamud 会加载 Daily Routines 2.3.2.0（保留了原插件 ID，之前的 DR 配置继续可用）。
-6. 进游戏后打开 Daily Routines 设置 → 本地模块，填入安装目录下的 `DRLocalUnlock.dll`
-   （即 `%APPDATA%\XIVLauncherCN\installedPlugins\DailyRoutines\2.3.2.0\DRLocalUnlock.dll`），
-   启用「本地模块-权限解锁」即可。
+## 说明
 
-> 仓库里的 `pluginmaster.json` 仅用于展示插件信息；请勿通过它在线安装。
-> 想恢复官方新版时，删除 `2.3.2.0` 文件夹并把备份的 `2.3.3.1` 放回原位即可。
+- sdrnoanti 是独立插件（InternalName `sdrnoanti`），内置 Daily Routines 2.3.2.0 及其依赖，受限模块解锁默认开启（可在插件安装目录的 `unlock-options.json` 中调整）。
+- 本仓库只分发编译产物，不包含源代码。
+- 日志：`%LOCALAPPDATA%\drmod-capsule\unlock.log`
