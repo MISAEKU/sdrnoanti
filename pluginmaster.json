@@ -1,0 +1,29 @@
+[
+  {
+    "Name": "sdrnoanti",
+    "InternalName": "DailyRoutines",
+    "AssemblyVersion": "2.3.2.0",
+    "Author": "AtmoOmen",
+    "Punchline": "sdrnoanti",
+    "Description": "sdrnoanti",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Daily",
+      "Auto",
+      "日常",
+      "自动"
+    ],
+    "CategoryTags": [
+      "other"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/MISAEKU/sdrnoanti",
+    "DownloadLinkInstall": "https://github.com/MISAEKU/sdrnoanti/releases/download/v2.3.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/MISAEKU/sdrnoanti/releases/download/v2.3.2.0/latest.zip"
+  }
+]
